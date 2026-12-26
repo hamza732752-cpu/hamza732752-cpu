@@ -19,25 +19,25 @@
 
 ### Featured project
 
-<div align="center">
-  <a href="https://github.com/hamza732752-cpu/Ultimate-Clipboard">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=hamza732752-cpu&repo=Ultimate-Clipboard&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=22d3ee&text_color=c9d1d9" alt="Ultimate-Clipboard repository card" />
-  </a>
-</div>
-
-<p align="center"><em>A modern Windows clipboard manager built with C# and WPF.</em></p>
+<p align="center">
+  <a href="https://github.com/hamza732752-cpu/Ultimate-Clipboard"><b>Ultimate-Clipboard</b></a> — a modern Windows clipboard manager built with C# and WPF.
+</p>
 
 ---
 
-### Stats
+### Stats &amp; languages
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hamza732752-cpu&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=22d3ee&text_color=c9d1d9&rank_icon=github" alt="GitHub stats" height="165" />
-  <img src="https://streak-stats.demolab.com?user=hamza732752-cpu&hide_border=true&background=0d1117&ring=a78bfa&fire=22d3ee&currStreakLabel=a78bfa&sideLabels=c9d1d9&dates=6b7280&currStreakNum=ffffff&sideNums=ffffff" alt="Streak stats" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hamza732752-cpu&theme=tokyonight" alt="Profile summary card" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hamza732752-cpu&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&langs_count=6" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hamza732752-cpu&theme=tokyonight" alt="Languages by repository" height="175" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=hamza732752-cpu&theme=tokyonight&utcOffset=0" alt="Productive time of day" height="175" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=hamza732752-cpu&hide_border=true&background=1a1b27&ring=a78bfa&fire=22d3ee&currStreakLabel=a78bfa&sideLabels=c9d1d9&dates=6b7280&currStreakNum=ffffff&sideNums=ffffff" alt="Streak stats" />
 </div>
 
 ---
@@ -45,7 +45,7 @@
 ### Contribution graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hamza732752-cpu&bg_color=0d1117&color=a78bfa&line=22d3ee&point=ffffff&area=true&area_color=7c3aed&hide_border=true" alt="Activity graph" />
+  <img src="https://ghchart.rshah.org/7c3aed/hamza732752-cpu" alt="Contribution chart" />
 </div>
 
 <div align="center">
