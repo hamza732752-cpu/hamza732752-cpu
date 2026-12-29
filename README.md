@@ -22,7 +22,6 @@
 | Project | What it is |
 |---|---|
 | **[Ultimate-Clipboard](https://github.com/hamza732752-cpu/Ultimate-Clipboard)** | A modern Windows clipboard manager built with C# and WPF. |
-| **[DragScroll](https://github.com/hamza732752-cpu/DragScroll)** | Windows tray utility — hold the right mouse button and drag to scroll. Speed presets, Ctrl+Alt+S pause, single instance. |
 | **[ramclean](https://github.com/hamza732752-cpu/ramclean)** | Windows memory trimmer in C++20 (Win32 only) — CLI + borderless dark GDI+ GUI. Trims working sets, purges standby list, resets file cache. |
 
 ---
